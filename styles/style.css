@@ -2,4 +2,87 @@
 
 .page {
   /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+  background-image: var(--bg-image);
+  background-color: var(--bg-color);
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.header {
+  height: 100hv;
+  min-height: 668px;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: 10px;
+}
+.decorated-zone {
+  position: relative;
+}
+
+.decorated-zone::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  height: 24px;
+  width: 25px;
+  border-top: 1px solid #ff0070;
+  border-right: 1px solid #ff0070;
+}
+
+.decorated-zone::after {
+  content: "";
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  border-bottom: 1px solid #ff0070;
+  border-left: 1px solid #ff0070;
+  width: 25px;
+  height: 25px;
+}
+
+.header__theme-menu {
+  justify-self: end;
+  align-self: start;
+  margin-top: 39px;
+}
+
+.header__theme-menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rec {
+  position: absolute;
+  top: 10px;
+  right: 19px;
+  font-family: inherit;
+  font-size: 18px;
+  line-height: 139%;
+  color: #ff0070;
+  text-align: center;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rec::after {
+  content: "";
+  display: block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #ff0070;
+  box-shadow: 0 0 4px 2px #ff0070;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
 }
