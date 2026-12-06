@@ -2,19 +2,15 @@
 
 .page {
   /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
-  background-image: var(--bg-image);
+
   background-color: var(--bg-color);
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
 }
 
 .header {
   height: 100vh;
   min-height: 668px;
   display: grid;
-  grid-template-rows: auto 1fr auto;
+  grid-template-rows: auto auto auto 1fr;
   padding: 10px;
   background-image: var(--header-bg-image, none);
   background-attachment: fixed;
@@ -22,6 +18,35 @@
   background-size: cover;
   background-repeat: no-repeat;
 }
+
+.header__theme-menu-list {
+  list-style: none;
+}
+
+.header__theme-menu-button {
+  background-color: transparent;
+  border: 1px solid transparent;
+  color: var(--accent-color, #ff0070);
+  text-transform: lowercase;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.header__theme-menu-button:hover {
+  border: 1px solid var(--accent-color, #ff0070);
+}
+
+.header__theme-menu-button:focus {
+  outline: none;
+  border-bottom: 1px solid var(--accent-color, #ff0070);
+}
+
+.header__theme-menu-button_active {
+  border: 1px solid var(--accent-color, #ff0070);
+  pointer-events: none;
+}
+
 .decorated-zone {
   position: relative;
 }
@@ -90,9 +115,10 @@
   font-weight: 700;
   font-size: 116px;
   line-height: 83%;
-  color: var(--title-color,#db00ff);
+  color: var(--title-color, #db00ff);
   text-shadow: 4px 4px 0 var(--accent-color);
   font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  margin-bottom: 55px;
 }
 
 @media (min-width: 768px) {
@@ -106,6 +132,41 @@
   color: var(--bg-color, #000028);
   font-size: 18px;
   font-weight: 700;
+  min-height: 117px;
+}
+
+.link {
+  color: inherit;
+  text-decoration: none;
+  text-shadow: 2px 2px 0 var(--accent-color, #ff0070);
+  cursor: pointer;
+}
+
+.link:hover {
+  border-bottom: 1px solid currentColor;
+}
+
+.link:focus-visible {
+  outline: 1px solid currentColor;
+  outline-offset: 2px;
+}
+
+.section-title {
+  color: var(--accent-color, #ff0070);
+  background-color: var(--bg-color);
+}
+
+.section__text {
+  font-weight: 400;
+font-size: 18px;
+line-height: 130%;
+color: var(--section-text-color, #f1b2ce);
+}
+
+.card__title-slim {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 130%;
 }
 
 .gallery {
