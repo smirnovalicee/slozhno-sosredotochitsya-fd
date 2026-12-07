@@ -11,7 +11,7 @@
     <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
-    <link rel="stylesheet" href="./styles/global.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/style.css" />
     <link rel="stylesheet" href="./styles/dark.css" />
@@ -50,8 +50,10 @@
       </nav>
       <h1 class="title">no focus</h1>
       <p class="title-decor">
-        Что делать, когда не можешь делать ничего Или почему нам так сложно
-        сконцентрироваться, особенно когда очень надо
+        <span class="title-text">
+          Что делать, когда не можешь делать ничего Или почему нам так сложно
+          сконцентрироваться, особенно когда очень надо
+        </span>
       </p>
     </header>
     <main class="main">
@@ -64,11 +66,14 @@
               Особенно сложно сосредоточиться, когда задач много и все они —
               важные. Где же легендарная многозадачность, когда она так нужна
               вам (и всем нанимающим менеджерам этого мира)? А дело в том, что
-              её просто не существует. Исследователи <a href="https://dana.org/news-and-insights/" class="link">выяснили</a>, что мозгу тяжело
-              концентрироваться даже на двух делах одновременно. А когда в поле
-              внимания попадает несколько важных задач, организм паникует и
-              выделяет кортизол и адреналин — «гормоны стресса». Из-за этого мы
-              работаем невнимательно: ошибаемся и быстро устаём.
+              её просто не существует. Исследователи
+              <a href="https://dana.org/news-and-insights/" class="link"
+                >выяснили</a
+              >, что мозгу тяжело концентрироваться даже на двух делах
+              одновременно. А когда в поле внимания попадает несколько важных
+              задач, организм паникует и выделяет кортизол и адреналин —
+              «гормоны стресса». Из-за этого мы работаем невнимательно:
+              ошибаемся и быстро устаём.
             </p>
           </article>
           <article class="card">
@@ -212,6 +217,7 @@
               class="gallery__image"
               src="./images/sunset.png"
               alt="Закат над морем."
+              loading="lazy"
             />
           </li>
           <li class="gallery__item">
@@ -219,6 +225,7 @@
               class="gallery__image"
               src="./images/ice-cream.png"
               alt="Мороженое с фруктами."
+              loading="lazy"
             />
           </li>
           <li class="gallery__item">
@@ -226,6 +233,7 @@
               class="gallery__image"
               src="./images/tape.png"
               alt="Аудиокассета."
+              loading="lazy"
             />
           </li>
           <li class="gallery__item">
@@ -233,11 +241,20 @@
               class="gallery__image"
               src="./images/books.png"
               alt="Стопка книг и чашка кофе."
+              loading="lazy"
+            />
+          </li>
+             <li class="gallery__item">
+            <img
+              class="gallery__image"
+              src="./images/street.png"
+              alt="Улица в перспективе."
+              loading="lazy"
             />
           </li>
         </ul>
       </section>
     </main>
-    <footer></footer>
+    <footer class="footer"></footer>
   </body>
 </html>
