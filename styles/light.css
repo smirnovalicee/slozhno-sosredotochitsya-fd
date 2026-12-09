@@ -11,4 +11,6 @@
   */
   --bg-image: url('..images/cover-image-ligth.png');
   --bg-color:  #fff1f7;;
+  --accent-color: #ff0070;
+  --section-text-color:#f1b2ce;
 }

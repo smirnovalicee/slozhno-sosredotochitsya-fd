@@ -3,27 +3,27 @@
 .page {
   /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
   background-color: var(--bg-color);
-  padding: 10px;
+  padding:10px;
+  background-image: var(--bg-image, none);
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover, cover;
+  background-repeat: no-repeat;
 }
 
 .header {
   height: 100vh;
   min-height: 668px;
   display: grid;
-  grid-template-rows: auto 1fr auto;
-  background-image: var(--header-bg-image, none), var(--bg-image, none);
-  background-attachment: fixed;
-  background-position: center;
-  background-size: cover, cover;
-  background-repeat: no-repeat;
-   margin-bottom: 40px;
-  padding-bottom: 66px; 
+  grid-template-rows: 1fr min-content 1fr;
+  padding: 10px 0;
+  margin-bottom: 32px;
 }
 
-
 .header .title-decor {
-  align-self: end;
+  align-self: start;
   justify-self: stretch;
+  margin-top: 44px;
 }
 
 .header__theme-menu-list {
@@ -65,8 +65,8 @@
 .decorated-zone::before {
   content: "";
   position: absolute;
-  top: 0px;
-  right: 0px;
+  top: 0;
+  right: 0;
   height: 24px;
   width: 25px;
   border-top: 1px solid #ff0070;
@@ -76,7 +76,7 @@
 .decorated-zone::after {
   content: "";
   position: absolute;
-  bottom: 0px;
+  bottom: 20px;
   left: 0px;
   border-bottom: 1px solid #ff0070;
   border-left: 1px solid #ff0070;
@@ -86,8 +86,8 @@
 
 .header__theme-menu {
   justify-self: end;
-  align-self: start;
-  margin-top: 65px;
+  align-self: center;
+  margin-bottom:29px;
 }
 
 .header__theme-menu-list {
@@ -104,7 +104,6 @@
   line-height: 139%;
   color: #ff0070;
   text-align: center;
-
   display: flex;
   align-items: center;
   gap: 10px;
@@ -128,8 +127,6 @@
   color: var(--title-color, #db00ff);
   text-shadow: 4px 4px 0 var(--accent-color);
   font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
-  margin-bottom: 55px;
-  margin-top: 73px; 
   align-self: center;
 }
 
@@ -150,7 +147,9 @@
 .title-text {
   line-height: 130%;
   display: block;
-  min-height: 117px;
+  width: 100%;
+  white-space: normal;
+  word-break: break-word;
 }
 
 .link {
@@ -237,5 +236,10 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-top:40px;
+  margin-top: 40px;
+  padding:10px;
+}
+
+.footer .decorated-zone {
+
 }
