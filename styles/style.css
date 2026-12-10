@@ -37,8 +37,8 @@
   text-transform: lowercase;
   cursor: pointer;
   font-size: 18px;
-  line-height: 1;
-  padding: 1.6px 13px;
+  line-height: 1.2;
+  padding: 1.5px 13px;
   box-sizing: border-box;
   font-weight: 400;
   font-family: "IBM Plex mono";
