@@ -19,8 +19,8 @@
   --header-text-color: #000028;
   --section-title-color: #ff0070;
   --card-title-color: #000028;
-  --main-title-color: #f1b2ce;
-  --corner-color:#ff0070;
+  --main-text-color: #f1b2ce;
+  --corner-color: #ff0070;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -34,6 +34,16 @@
     --section-title-color: #ff0070;
     --card-title-color: #000028;
     --main-text-color: #f1b2ce;
-      --corner-color:#ff0070;
+    --corner-color: #ff0070;
+  }
+} 
+
+:root.theme-dark .rec {
+  display: flex;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(.theme-light) .rec {
+    display: flex;
   }
 }

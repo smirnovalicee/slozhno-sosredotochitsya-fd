@@ -3,7 +3,7 @@
 .page {
   /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
   background-color: var(--bg-color);
-  padding:0 10px;
+  padding: 0 10px;
   background-image: var(--bg-image, none);
   background-attachment: fixed;
   background-position: center;
@@ -23,7 +23,6 @@
 .header .title-decor {
   align-self: center;
   justify-self: stretch;
-
 }
 
 .header__theme-menu-list {
@@ -97,14 +96,14 @@
 
 .rec {
   position: absolute;
-  top:10px;
+  top: 10px;
   right: 8px;
   font-family: inherit;
   font-size: 18px;
   line-height: 139%;
   color: #ff0070;
   text-align: center;
-  display: flex;
+  display: none;
   align-items: center;
   gap: 10px;
 }
@@ -126,7 +125,7 @@
   line-height: 83%;
   color: var(--title-color, #db00ff);
   text-shadow: 4px 4px 0 var(--accent-color);
- 
+
   font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
   align-self: center;
 }
@@ -239,9 +238,63 @@
   display: flex;
   align-items: center;
   justify-content: center;
- margin-top: 40px;
+  margin-top: 40px;
   padding: 10px 0;
 }
 
-.footer .decorated-zone {
+@media (width >= 768px) {
+  .page {
+    padding: 0 20px;
+  }
+  .header__theme-menu-list {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .header__theme-menu {
+    justify-self: center;
+    align-self: start;
+  }
+
+  .header .title-decor {
+    width: 491px;
+    justify-self: end;
+  }
+
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:20px;
+  }
+}
+
+@media (width >= 1024px) {
+  .main {
+    gap: 80px;
+  }
+
+  .section_type_grid {
+    display: grid;
+    grid-template-columns: 315px 1fr;
+    gap: 20px;
+    align-items: start;
+  }
+
+  .section__text {
+    max-width: 100%;
+  }
+
+  .section_type_cards .cards-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: start;
+    gap: 20px;
+  }
+  .section_type_cards .card {
+    margin-top: 0;
+  }
+
+  .section_type_cards .section-title {
+    max-width: 315px;
+  }
 }
