@@ -9,8 +9,16 @@
     Так стили написанные ниже будут иметь больший вес,
     чем стили в медиазапросе предпочтений пользователя
   */
-  --bg-image: url('..images/cover-image-ligth.png');
+  --bg-image: url("..images/cover-image-ligth.png");
   --bg-color:  #fff1f7;;
-  --accent-color: #ff0070;
-  --section-text-color:#f1b2ce;
+  --section-text-color: #f1b2ce;
+  --title-color: #ffc2e6;
+  --accent-color: #ff8dcb;
+
+  
+  --header-text-color:#353430;
+  --section-titl-color:#353430;
+  --card-title-color:#353430;
+  --main-title-color:#353430;
+
 }
