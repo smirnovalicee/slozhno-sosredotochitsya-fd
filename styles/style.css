@@ -229,7 +229,7 @@
   padding: 10px 0;
 }
 
-@media (width: 768px) {
+@media (min-width: 768px) {
   .page {
     padding: 0 20px;
   }
@@ -264,7 +264,7 @@
     right: 11px;
   }
 
-  .header .title-decor {
+  .title-text{
     justify-self: end;
     max-width: 364px;
     text-align: left;
@@ -330,7 +330,7 @@
   }
 }
 
-@media (width: 1024px) {
+@media (min-width: 1024px) {
   .page {
     padding: 0 20px;
   }
@@ -380,7 +380,7 @@
     margin-left: -19px;
   }
 
-  .header .title-decor {
+  .title-text {
     max-width: 491px;
     width: 100%;
     justify-self: end;
@@ -400,6 +400,11 @@
     display: grid; /*если тут убрать грид все поломается*/
   }
 
+  .section_type_grid .cards-wrapper {
+    width: 100%;
+    max-width: 649px;
+    box-sizing: border-box;
+  }
   .section__text {
     max-width: 100%;
   }
