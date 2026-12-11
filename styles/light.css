@@ -10,19 +10,18 @@
     чем стили в медиазапросе предпочтений пользователя
   */
   --bg-image: url("..images/cover-image-ligth.png");
-  --bg-color:  #fff1f7;;
+  --bg-color: #fff1f7;
 
   --title-color: #ffc2e6;
-  --accent-color: #ff8dcb;;
+  --accent-color: #ff8dcb;
 
-  --header-text-color:#353430;
-  --section-title-color:#353430;
-  --card-title-color:#353430;
-  --main-text-color:#353430;
-  --corner-color:#353430;
-
+  --header-text-color: #353430;
+  --section-title-color: #353430;
+  --card-title-color: #353430;
+  --main-text-color: #353430;
+  --corner-color: #353430;
 }
 
 :root.theme-light .rec {
-  display:none;
+  display: none;
 }

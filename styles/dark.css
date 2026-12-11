@@ -36,7 +36,7 @@
     --main-text-color: #f1b2ce;
     --corner-color: #ff0070;
   }
-} 
+}
 
 :root.theme-dark .rec {
   display: flex;
