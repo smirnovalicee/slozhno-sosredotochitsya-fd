@@ -11,15 +11,15 @@
   */
   --bg-image: url("..images/cover-image-ligth.png");
   --bg-color: #fff1f7;
-
   --title-color: #ffc2e6;
   --accent-color: #ff8dcb;
-
   --header-text-color: #353430;
   --section-title-color: #353430;
   --card-title-color: #353430;
   --main-text-color: #353430;
   --corner-color: #353430;
+  --corner-color-hover: rgba(53, 52, 48, 0.4);
+  --font-family: "IBM Plex Mono", monospace;
 }
 
 :root.theme-light .rec {

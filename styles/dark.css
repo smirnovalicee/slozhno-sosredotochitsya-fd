@@ -11,11 +11,7 @@
   --bg-image: url("../images/cover-image-dark.png");
   --bg-color: #000028;
   --title-color: #db00ff;
-
-  --font-family: "IBM Plex Mono", monospace;
-  --text-shadow: 4px 4px 0 0 #ff0070;
   --accent-color: #ff0070;
-
   --header-text-color: #000028;
   --section-title-color: #ff0070;
   --card-title-color: #000028;
@@ -28,7 +24,6 @@
     --bg-color: #000028;
     --title-color: #db00ff;
     --font-family: "IBM Plex Mono", monospace;
-    --text-shadow: 4px 4px 0 0 #ff0070;
     --accent-color: #ff0070;
     --header-text-color: #000028;
     --section-title-color: #ff0070;
