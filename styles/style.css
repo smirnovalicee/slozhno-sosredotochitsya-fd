@@ -13,7 +13,6 @@
 
 .header {
   min-height: 100vh;
-  min-height: 668px;
   display: grid;
   grid-template-rows: 1fr min-content 1fr;
   padding: 10px 0;
@@ -121,7 +120,7 @@
 .title {
   font-family: var(--font-family);
   font-weight: 700;
-  font-size: 116px;
+
   line-height: 83%;
   color: var(--title-color, #db00ff);
   text-shadow: 4px 4px 0 var(--accent-color);
@@ -176,7 +175,6 @@
 }
 
 .section-title {
-  color: var(--accent-color, #ff0070);
   background-color: var(--bg-color);
   font-weight: 700;
   font-size: 18px;
@@ -215,7 +213,6 @@
   grid-template-rows: 1fr;
   gap: 10px;
   list-style: none;
-  gap: 10px;
 }
 
 .gallery__item {
@@ -380,7 +377,7 @@
     margin-right: -20px;
     padding-left: 20px;
     padding-right: 20px;
-    min-height: 786px;
+    /*min-height: 786px;*/
   }
 
   .header.decorated-zone::before {
@@ -389,7 +386,7 @@
   }
 
   .header.decorated-zone::after {
-    bottom: 42px;
+   /* bottom: 42px;*/
     left: 20px;
   }
 
@@ -407,17 +404,22 @@
     padding-left: 0;
     text-align: left;
     margin-left: -19px;
-    margin-top: -14px;
+   /* margin-top: -14px;*/
   }
 
   .header .title-decor {
     width: 491px;
+    max-width: none;
     justify-self: end;
-    margin-top: -20px;
+    /*margin-top: -20px;*/
   }
 
   .main {
     gap: 80px;
+  }
+
+  .section-title {
+    max-width: none;
   }
 
   .section_type_grid {
@@ -494,6 +496,6 @@
   }
 
   .footer.decorated-zone::after {
-    bottom: 36px;
+   /* bottom: 36px;*/
   }
 }
