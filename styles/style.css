@@ -264,7 +264,7 @@
     right: 11px;
   }
 
-  .title-text{
+  .title-text {
     justify-self: end;
     max-width: 364px;
     text-align: left;
@@ -347,22 +347,6 @@
   .header {
     padding-top: 20px;
     padding-bottom: 20px;
-  }
-
-  .decorated-zone {
-    margin-left: -20px;
-    margin-right: -20px;
-    padding-left: 20px;
-    padding-right: 20px;
-  }
-
-  .header.decorated-zone::before {
-    top: 18px;
-    right: 19px;
-  }
-
-  .header.decorated-zone::after {
-    left: 20px;
   }
 
   .rec {
@@ -459,20 +443,11 @@
   }
 
   .footer {
-    margin-top: 60px;
+    margin-top: 68px;
   }
 
   .footer-title {
     margin-left: 1px;
   }
-  /*когда уголки убираю от сюда они криво стоят*/
-  .footer.decorated-zone::before {
-    top: 20px;
-    right: 19px;
-  }
-
-  .footer.decorated-zone::after {
-    bottom: 20px;
-    left: 19px;
-  }
+ 
 }
