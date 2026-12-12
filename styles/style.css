@@ -93,6 +93,7 @@
 }
 
 .rec {
+  font-family: "IBM Plex mono", monospace;
   position: absolute;
   top: 10px;
   right: 8px;
@@ -246,18 +247,17 @@
     margin-left: -19px;
   }
 
-  .header.decorated-zone::before {
+  .decorated-zone::before {
     top: 21px;
     right: 1px;
   }
 
-  .header.decorated-zone::after {
+  .decorated-zone::after {
     bottom: 20px;
     left: 0;
   }
 
   .rec {
-    font-family: "IBM Plex mono", monospace;
     display: flex;
     align-items: center;
     top: 22px;
@@ -349,14 +349,6 @@
     padding-bottom: 20px;
   }
 
-  .rec {
-    font-family: "IBM Plex mono", monospace;
-    display: flex;
-    align-items: center;
-    top: 19px;
-    right: 27px;
-  }
-
   .title {
     justify-self: start;
     padding-left: 0;
@@ -371,7 +363,6 @@
   }
 
   .main {
-    gap: 80px;
     margin-top: 60px;
   }
 
@@ -381,7 +372,6 @@
 
   .section_type_grid {
     grid-template-columns: 315px 1fr;
-    display: grid; /*если тут убрать грид все поломается*/
   }
 
   .section_type_grid .cards-wrapper {
@@ -449,5 +439,4 @@
   .footer-title {
     margin-left: 1px;
   }
- 
 }

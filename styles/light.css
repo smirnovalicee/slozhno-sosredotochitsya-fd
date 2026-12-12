@@ -19,7 +19,6 @@
   --main-text-color: #353430;
   --corner-color: #353430;
   --corner-color-hover: rgba(53, 52, 48, 0.4);
-  --font-family: "IBM Plex Mono", monospace;
 }
 
 :root.theme-light .rec {

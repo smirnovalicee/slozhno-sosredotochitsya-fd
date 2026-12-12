@@ -17,19 +17,20 @@
   --card-title-color: #000028;
   --main-text-color: #f1b2ce;
   --corner-color: #ff0070;
+  --corner-color-hover: rgba(255, 0, 112, 0.4);
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg-image: url("../images/cover-image-dark.png");
     --bg-color: #000028;
     --title-color: #db00ff;
-    --font-family: "IBM Plex Mono", monospace;
     --accent-color: #ff0070;
     --header-text-color: #000028;
     --section-title-color: #ff0070;
     --card-title-color: #000028;
     --main-text-color: #f1b2ce;
     --corner-color: #ff0070;
+    --corner-color-hover: rgba(255, 0, 112, 0.4);
   }
 }
 
